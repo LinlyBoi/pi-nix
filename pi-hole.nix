@@ -24,6 +24,7 @@
         upstreams = [ "1.1.1.1" "1.0.0.1" ];
         hosts = [
           "100.64.26.26 music.pi"
+          "100.64.26.26 photos.pi"
           "100.64.26.26 nextcloud.pi"
           "100.64.26.26 hledger.pi"
           "100.64.26.26 pi.hole"

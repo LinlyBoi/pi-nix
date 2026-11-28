@@ -16,6 +16,7 @@
       ./navidrome.nix
       ./nextcloud.nix
       ./bandwidth.nix
+      ./photos.nix
     ];
   services.journald.extraConfig = ''
   Storage=volatile
