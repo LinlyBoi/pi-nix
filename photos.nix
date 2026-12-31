@@ -4,7 +4,7 @@
   services.immich = {
     enable = true;
     port = 2283;
-    package = pkgs.unstable.immich
+    package = pkgs.unstable.immich;
 
     settings.logging = {
       enabled = true;
